@@ -134,5 +134,5 @@ Correct. Resource Health is a tailored view of your actual Azure resources. It p
 https://learn.microsoft.com/en-us/certifications/exams/az-900
 
 https://www.examtopics.com/exams/microsoft/az-900/
- 
+ https://www.reddit.com/r/AzureCertification/comments/himunc/study_notes_for_az900_passed_with_9801000/
 
